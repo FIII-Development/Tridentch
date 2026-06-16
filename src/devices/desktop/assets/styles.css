@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.desktop-root {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+.container {
+  width: 300px;
+  min-height: 300px;
+  background: #1e293b;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  overflow: hidden;
+}
+
+h3 {
+  color: rgba(255, 255, 255, 0.9);
+  background-color: #334155;
+  margin: 0;
+  margin-bottom: 12px;
+  padding: 12px;
+  width: 100%;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding-bottom: 16px;
+}
+
+input {
+  width: 85%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #334155;
+  background-color: #000000 !important;
+  color: #ffffff !important;
+  box-sizing: border-box;
+}
+
+input[type="password"]::-webkit-credentials-runtime-toggle-button,
+input[type="password"]::-webkit-contacts-auto-fill-button,
+input[type="password"]::-ms-reveal {
+  filter: invert(1) brightness(1.5);
+  opacity: 0.8;
+  cursor: pointer;
+}
+
+input[type="password"]::-webkit-credentials-runtime-toggle-button:hover,
+input[type="password"]::-ms-reveal:hover {
+  opacity: 1;
+}
+
+button {
+  width: 80%;
+  padding: 8px;
+  margin-top: 8px;
+  border-radius: 4px;
+  border: none;
+  background-color: #000000;
+  color: #ffffff;
+  font-weight: bold;
+  cursor: pointer;
+}
